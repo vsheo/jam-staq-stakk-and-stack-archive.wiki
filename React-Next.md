@@ -1,8 +1,18 @@
 # React/Next
 
 ## User eXperience
+### Doelgroep
+- Wie zijn de gebruikers?
+- Welke apparaten gebruiken ze?
+- Hebben ze snel internet, of juist niet?
 
-### Doelgroep & randvoorwaarden
+### Randvoorwaarden
+- Wat voor type pagina genereert jouw tech-stack?
+- Maakt de toepassing veel gebruik van 3D-animaties?
+- Vraagt de frontend veel rekenkracht van JavaScript?
+- Is er veel netwerkverkeer tijdens gebruik?
+- Kan de website omgaan met wegvallend internet, of is een continue verbinding nodig?
+
 
 ### Wat is de User eXperience
 
