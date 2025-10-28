@@ -106,4 +106,4 @@ als page.js of route.js wel aanwezig is, dan wordt alleen de inhoud van die file
 
 
 ## componenten
-op React.dev kan je leren hoe je comp
+om componenten te maken heb je react nodig, op [react.dev](https://react.dev/) kan je leren hoe
