@@ -50,4 +50,10 @@ en vue files kunnen componenten zijn of paginas, dit hangt af van waar je de fil
 - in `/pages` is het een page
 maar de structuur binnen de component is hetzelfde
 
+vue heeft wat ik goed vindt aan svelte: alle code voor 1 component bij elkaar in dezelfde file
+nuxt heeft wat ik goed vindt aan 11ty: alle layouts in 1 folder
+en nuxt maakt elke /page/vue file tot een route
+als je veel folders in folders hebt in svelte is het moeilijker om overzicht te houden op je makken structuur, ook omdat elke folder dezelfde file names heeft layout.svelte, page.svelte
+in nuxt voorkomt je dat omdat door de layouts appart te houden en doordat je zelf de naam van je .vue files mag bepalen 
+
 ## Content Management eXperience
